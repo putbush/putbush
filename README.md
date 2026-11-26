@@ -42,7 +42,7 @@ Backend-разработчик из Санкт-Петербурга. Основ�
 ### Тестирование и Frontend
 
 <p>
-  <img src="https://img.shields.io/badge/Jest-161B22?style=flat-square&logo=jest&logoColor=C21325" alt="Jest">
+  <img src="https://img.shields.io/badge/Jest-C21325.svg?style=flat-square&amp;logo=jest&amp;logoColor=white" alt="Jest">
   <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
   <img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js">
 </p>
@@ -59,7 +59,7 @@ Backend-разработчик из Санкт-Петербурга. Основ�
     >
   </a>
   &nbsp;
-  <a href="https://hh.ru/resume/5ef5dd0dff10d434680039ed1f776a32634342">
+  <a href="">
     <img
       src="https://img.shields.io/badge/Резюме-30363D?style=for-the-badge&logo=readdotcv&logoColor=white"
       alt="Резюме"
